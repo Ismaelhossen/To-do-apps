@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Ismail-এর প্রিমিয়াম টু-ডু</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ব্যাকগ্রাউন্ড অর্ব -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- কনফেটি -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <div class="app-container">
+        <!-- হেডার -->
+        <div class="header">
+            <h1>
+                <span class="icon-wrap"><i class="fas fa-list-check"></i></span>
+                টু-ডু
+            </h1>
+            <div class="user-badge">
+                <span class="user-avatar">I</span>
+                <span class="user-name">Ismail</span>
+            </div>
+            <span class="task-count" id="taskCount">০টি টাস্ক</span>
+        </div>
+
+        <!-- ওয়েলকাম টেক্সট -->
+        <div class="welcome-text">
+            <span class="wave">👋</span>
+            স্বাগতম, <strong>Ismail</strong>! আজকের কাজ শুরু করুন
+        </div>
+
+        <!-- প্রগ্রেস বার -->
+        <div class="progress-wrap">
+            <div class="progress-labels">
+                <span>অগ্রগতি</span>
+                <span id="progressPercent">০%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <!-- ইনপুট -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <input type="text" id="taskInput" placeholder="নতুন কাজ যোগ করুন..." maxlength="100" />
+                <i class="fas fa-pen"></i>
+            </div>
+            <button class="add-btn" id="addBtn">
+                <i class="fas fa-plus"></i> যোগ করুন
+            </button>
+        </div>
+
+        <!-- ফিল্টার -->
+        <div class="filter-area">
+            <button class="filter-btn active" data-filter="all">
+                সব <span class="filter-badge" id="badgeAll">০</span>
+            </button>
+            <button class="filter-btn" data-filter="active">
+                অসম্পূর্ণ <span class="filter-badge" id="badgeActive">০</span>
+            </button>
+            <button class="filter-btn" data-filter="completed">
+                সম্পন্ন <span class="filter-badge" id="badgeCompleted">০</span>
+            </button>
+        </div>
+
+        <!-- টাস্ক লিস্ট -->
+        <div class="task-list" id="taskList"></div>
+    </div>
+
+    <!-- টোস্ট -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">সফল!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
