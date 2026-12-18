@@ -39,7 +39,7 @@ function loadTasks() {
         try { tasks = JSON.parse(stored); } catch { tasks = []; }
     } else {
         tasks = [
-            { id: Date.now() + 1, text: 'Ismail-এর প্রথম টাস্ক ✨', completed: false },
+            { id: Date.now() + 1, text: 'IsMail-এর প্রথম টাস্ক ✨', completed: false },
             { id: Date.now() + 2, text: 'জিমে যাও', completed: true },
             { id: Date.now() + 3, text: 'প্রজেক্ট জমা দাও', completed: false }
         ];
